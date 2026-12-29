@@ -45,7 +45,7 @@ node tools/merge-keywords.js --report report.md
 
 ## `devmode.js`
 
-Toggles the plugin's dev log idempotently. Use it via the project command `/devmode on|off` (`.opencode/commands/devmode.md`) or directly:
+Toggles the plugin's dev log idempotently. Run it from the plugin folder:
 
 ```bash
 node tools/devmode.js status   # current state

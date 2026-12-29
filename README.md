@@ -66,7 +66,8 @@ After `idleAfterMs` (2500 ms) of silence, the overlay switches to a random idle 
 ### 6. Slash commands
 
 - `/motoko` toggles overlay visibility.
-- `/devmode on|off` toggles dev log writing (`CONFIG.dev.enabled`). It is a project command: it is listed only in sessions opened inside the plugin project.
+
+Dev logging is toggled from the command line with `tools/devmode.js` (`node tools/devmode.js on|off|status`); see [`tools/README.md`](tools/README.md).
 
 ### 7. Dev logging (simple)
 
@@ -76,9 +77,6 @@ With `dev.enabled: true`, every reasoning delta is appended as a line to `thinki
 
 ```
 motoko/                  Plugin folder (project root)
-├── .opencode/
-│   └── commands/
-│       └── devmode.md   Project command `/devmode on|off`
 ├── AGENTS.md            Project conventions
 ├── plugin.toml          Plugin manifest
 ├── init.ts              Embedded configuration + plugin logic
@@ -180,7 +178,7 @@ The `motoko/` folder is the single canonical copy of the plugin; do not duplicat
 }
 ```
 
-Then reload from *Settings → Extensions → Plugins → Reload* and approve the plugin when asked (approval is tied to the hash of its files, so any change requires a new approval). Image paths are relative to the plugin folder and work unchanged. The `/devmode` command lives in the project's `.opencode/commands/` and is available only in sessions opened inside the plugin project.
+Then reload from *Settings → Extensions → Plugins → Reload* and approve the plugin when asked (approval is tied to the hash of its files, so any change requires a new approval). Image paths are relative to the plugin folder and work unchanged.
 
 ## Tools
 
@@ -201,3 +199,4 @@ The `tools/` folder contains development support scripts (thinking log analysis,
 - The plugin does not modify OpenCode configuration files; global registration is a manual entry in `~/.config/opencode/opencode.jsonc`.
 - All images are loaded with `Images.Load` (plugin-relative).
 - The plugin declares no capabilities: the dev log uses the confined plugin data files.
+
