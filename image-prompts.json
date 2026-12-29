@@ -1,0 +1,61 @@
+{
+  "base_instruction": "In the reference image, without modifying the background, framing, or general position of the subject, modify facial expression, torso posture, shoulders, arms, neck, head, and hair to express/represent",
+  "states": [
+    {
+      "name": "hesitation",
+      "prompt": "uncertain facial expression, slightly raised inner eyebrows, slightly parted lips as if about to speak but stopping, gaze flickering sideways, head tilted slightly to one side, neck relaxed but tentative, torso slightly leaned back, shoulders gently rounded inward, arms slightly away from the body with elbows bent, hands open and hesitant, hair naturally falling without sudden movement"
+    },
+    {
+      "name": "doubt",
+      "prompt": "skeptical facial expression, furrowed brows, lips pressed together or slightly pursed, glance cast to the side, head tilted with chin slightly raised, neck steady, torso upright but slightly rigid, shoulders level but tense, arms crossed or hands on hips, hair neatly in place, expression of uncertainty"
+    },
+    {
+      "name": "realization",
+      "prompt": "wide-eyed expression, mouth open in a small 'o' of sudden understanding, bright and focused gaze, head upright and slightly lifted, neck straight, torso open and forward-leaning, shoulders back and relaxed, arms slightly extended outward, hair with a subtle sense of movement as if caught in a moment of insight"
+    },
+    {
+      "name": "resolve",
+      "prompt": "determined facial expression, firm jawline, lips set in a straight line, direct and steady gaze, head held high and straight, neck strong and aligned, torso upright and confident, shoulders broad and squared, arms at the sides or slightly bent in a decisive pose, hair smooth and controlled, expression of firm decision"
+    },
+    {
+      "name": "analysis",
+      "prompt": "concentrated facial expression, slightly lowered brows, focused and intent eyes, head tilted slightly forward, neck extended toward the subject, torso upright and attentive, shoulders level and relaxed, arms crossed or hands clasped in front, hair calm and orderly, expression of deep thought"
+    },
+    {
+      "name": "recall",
+      "prompt": "distant and thoughtful gaze, eyes slightly unfocused or looking upward and to the side, lips closed in a neutral line, head tilted slightly backward, neck relaxed, torso upright but loose, shoulders relaxed and slightly dropped, arms at the sides in a natural position, hair softly falling, expression of remembering something from the past"
+    },
+    {
+      "name": "conflict",
+      "prompt": "tense facial expression, furrowed and drawn-together brows, twisted mouth or tightly pressed lips, divided gaze, head slightly turned to one side, neck slightly strained, torso slightly twisted or guarded, shoulders slightly hunched or tense, arms in a defensive or crossed position, hair slightly disheveled by inner tension"
+    },
+    {
+      "name": "breakthrough",
+      "prompt": "illuminated facial expression, bright eyes, broad smile or open mouth in an exclamation of discovery, direct and alive gaze, head upright and slightly raised, neck straight and confident, torso open and forward, shoulders back and expansive, arms slightly open or gesturing outward, hair with a sense of energy and movement, expression of sudden success"
+    },
+    {
+      "name": "calm",
+      "prompt": "serene facial expression, lips curved in a gentle faint smile, relaxed and soft gaze, head straight and at ease, neck relaxed, torso upright but not rigid, shoulders dropped and loose, arms at the sides in a natural relaxed position, hair smooth and calm, expression of inner peace"
+    },
+    {
+      "name": "add",
+      "prompt": "open and propositive facial expression, gaze slightly lifted with interest, head tilted forward with engagement, neck aligned and active, torso slightly forward-leaning, shoulders open and welcoming, arms slightly extended forward holding a tranparent tablet with a neon + simobl painted on with one hand an a pen made of light in the other, hands open in a giving gesture, hair naturally falling, expression of contribution"
+    },
+    {
+      "name": "edit",
+      "prompt": "focused and precise facial expression, direct gaze, head slightly tilted, neck steady, torso upright and attentive, shoulders level, arms slightly bent with hands positioned as typing on a transparent keyboard made of light mid air, hair neat and orderly, expression of careful modification"
+    },
+    {
+      "name": "continue",
+      "prompt": "determined and forward-moving facial expression, fixed gaze ahead, head held straight, neck aligned with the torso, torso upright and in motion, shoulders level and balanced, arms slightly bent in a walking or advancing position, hair with a subtle sense of forward motion, expression of perseverance"
+    },
+    {
+      "name": "stop",
+      "prompt": "decisive and firm facial expression, direct and authoritative gaze, head held straight and still, neck strong and steady, torso upright and immovable, shoulders broad and squared, arms in a blocking position, the stop gesture, hair perfectly still, expression of halt and boundary"
+    },
+    {
+      "name": "search",
+      "prompt": "exploratory facial expression, eyes scanning the surroundings, head slightly turned or tilted as if observing, neck flexible and active, torso upright and attentive, shoulders level and relaxed, looking in a magnifying glass made of light held in hand, like if looking for something, hair naturally falling, expression of seeking and discovery."
+    }
+  ]
+}

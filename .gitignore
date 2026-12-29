@@ -1,0 +1,15 @@
+# Local backups
+old/
+motoko-backup/
+
+# Development logs (personal reasoning data)
+*.log
+thinking-simple.log
+
+# Tool outputs
+keywords-report.md
+sample.txt
+openers.txt
+
+# Session exports
+motoko.json

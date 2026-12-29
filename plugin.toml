@@ -1,0 +1,7 @@
+id = "motoko"
+name = "Motoko"
+version = "2.0.0"
+contract = "1.22"
+entry = "init.ts"
+description = "Motoko Kusanagi artwork for OpenCode Desktop, driven by streaming thinking"
+capabilities = []
