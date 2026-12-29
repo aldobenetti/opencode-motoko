@@ -187,11 +187,7 @@ The `tools/` folder contains development support scripts (thinking log analysis,
 ## TODO
 
 - [x] Add the operational states `add`, `edit`, `continue`, `stop`, `search`
-- [ ] Generate the final state images from `image-prompts.json` with image generation software, keeping background, framing and subject position from `motoko.jpeg` and varying only expression, posture and hair
-- [ ] Verify that every state has its `.jpeg` file in `img/`
-- [ ] Test fading: `enabled: true` (100 ms out/in, 50% black) and `enabled: false` (direct switch)
-- [ ] Test idle rotation among `idle1`, `idle2`, `idle3` at random 10–20 s intervals
-- [ ] Test that reasoning correctly overrides idle
+- [ ] Procedurally generate the final state images from `image-prompts.json` with image generation software, keeping background, framing and subject position from `motoko.jpeg` and varying only expression, posture and hair
 - [x] Register globally via `plugins` in `~/.config/opencode/opencode.jsonc` (verify across multiple chats/projects)
 
 ## Notes
